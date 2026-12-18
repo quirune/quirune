@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/quirune-header.svg" alt="quirune. / Curiosity into Creation." width="760">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/quirune_wordmark_brand-dark.svg">
+    <img src="./assets/quirune_wordmark_brand.svg" alt="quirune." width="520">
+  </picture>
 </p>
 
 学びや練習の中で「ここ、もっと使いやすくならないかな」と思ったところから、小さなツールを作っています。  
