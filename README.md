@@ -5,8 +5,13 @@
   </picture>
 </p>
 
-学びや練習の中で「ここ、もっと使いやすくならないかな」と思ったところから、小さなツールを作っています。  
-I build small tools for studying, reading, and training.
+## About me
+
+こんにちは、quirune. です。学び方を考えたり、そのアイデアをアプリにしたりしています。今とくに気になっているのは、**新しく覚えることと、忘れる前の復習をどう組み合わせるか**。記憶や復習のアルゴリズムを調べながら、毎日の勉強に使える形を試しています。
+
+学習アプリ以外にも、配信で使うツールや、触ると反応が返ってくる画面を作っています。3DやLive2Dを少し触ってみたり、配信画面の見せ方を考えたりするのも好きです。
+
+I’m an indie developer interested in how we learn and remember. I also make livestream tools and interactive experiences, and dabble in 3D and Live2D.
 
 ## Selected projects
 
