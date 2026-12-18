@@ -5,23 +5,22 @@
   </picture>
 </p>
 
-## About me
+> Curiosity into Creation.
 
-こんにちは、quirune. です。学び方を考えたり、そのアイデアをアプリにしたりしています。今とくに気になっているのは、**新しく覚えることと、忘れる前の復習をどう組み合わせるか**。記憶や復習のアルゴリズムを調べながら、毎日の勉強に使える形を試しています。
+## 学び方を、設計する
 
-学習アプリ以外にも、配信で使うツールや、触ると反応が返ってくる画面を作っています。3DやLive2Dを少し触ってみたり、配信画面の見せ方を考えたりするのも好きです。
+間隔反復や記憶のモデルに興味があります。いま考えているのは、次の復習日だけじゃなく、**試験までに何をいつ初めて学び、どこで復習するか**まで一緒に決めること。30秒で終わる単語と、10分かかる数学の問題を、同じ「1問」として数えない計画を考えたい。
 
-I’m an indie developer interested in how we learn and remember. I also make livestream tools and interactive experiences, and dabble in 3D and Live2D.
+## 教材は、使い方から考える
 
-## Selected projects
+同じ英文でも、訳す・聞く・自分で言うでは練習していることが違う。数学でも、解法のどこでつまずくかによって次に解くべき問題は変わる。教材の中身を増やすだけじゃなくて、ひとつの素材をどう切り分ければ違う練習に使えるかを考えています。
 
-**[LapTap](https://github.com/quirune/LapTap)** · 陸上の練習用ラップタイマー  
-走りながら画面を見なくても、タップでラップを刻めるストップウォッチ。[ブラウザで試す ↗](https://quirune.github.io/LapTap/)
+## 触ってわかる画面
 
-**[English Note](https://github.com/quirune/english-note)** · 英文を読むためのノート  
-英文を読みながら、訳とメモをその場に残せるブラウザノート。
+配信で使うツールや、操作すると画面が反応する仕掛けも作っています。勉強の画面なら、迷わず次に進めること。配信の画面なら、触った結果が見ている人にも伝わること。どこにボタンを置くかと同じくらい、押したあとに何が起きるかが気になります。
 
-**[Lecture PDF Notes](https://github.com/quirune/lecture-pdf-notes)** · 講義PDFとノートをひとつに  
-PDFのページに紐づけてメモを残せるリーダー。数式はLaTeXで書けます。
+## 画面の向こう側
 
-<sub>Explore. Think. Create.　·　<a href="https://x.com/quirune_">X @quirune_</a></sub>
+ワードマークや配信画面を作ったり、3DやLive2Dで絵を少し動かしてみたり。全部を大きく動かすより、目線や小さなループひとつで印象がどう変わるかを試しています。
+
+<sub><a href="https://x.com/quirune_">X @quirune_</a></sub>
